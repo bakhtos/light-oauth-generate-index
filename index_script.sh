@@ -27,7 +27,7 @@ collect_line_stats() {
             --arg file "$file_name" \
             --argjson size_bytes "$size_bytes" \
             --argjson line_count "$line_count" \
-            '{file: $file, size_bytes: $size_bytes, line_count: $line_count}'
+            '{file: $file, bytes: $size_bytes, lines: $line_count}'
     done | jq -s '.'
 }
 
@@ -37,7 +37,7 @@ collect_metrics_summary() {
     local total_size_bytes=0
 
     if [[ ! -d "$search_dir" ]]; then
-        printf '%s\n' '{"file_count":0,"total_size_bytes":0}'
+        printf '%s\n' '{"files":0,"total_bytes":0}'
         return
     fi
 
@@ -54,7 +54,7 @@ collect_metrics_summary() {
         LC_ALL=C sort
     )
 
-    printf '{"file_count":%d,"total_size_bytes":%d}\n' "$file_count" "$total_size_bytes"
+    printf '{"files":%d,"total_bytes":%d}\n' "$file_count" "$total_size_bytes"
 }
 
 parse_run_log() {
@@ -147,7 +147,7 @@ runs_json="$(
                     --argjson traces "$traces_json" \
                     --argjson metrics "$metrics_json" \
                     '{
-                        name: $name,
+                        test: $name,
                         start: $start,
                         end: $end,
                         logs: $logs,
@@ -163,10 +163,10 @@ runs_json="$(
             --argjson end "$(jq '.run_end' <<< "$run_meta")" \
             --argjson subdirectories "$subdirs_json" \
             '{
-                name: $name,
+                run: $name,
                 start: $start,
                 end: $end,
-                subdirectories: $subdirectories
+                tests: $subdirectories
             }'
     done | jq -s '.'
 )"
