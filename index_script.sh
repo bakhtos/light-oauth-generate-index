@@ -4,10 +4,9 @@ set -euo pipefail
 BASE_DIR="${1:-.}"
 OUTPUT_JSON="${2:-lo_runs.json}"
 
-collect_file_stats() {
+collect_line_stats() {
     local search_dir="$1"
     local pattern="$2"
-    local mode="$3"
 
     if [[ ! -d "$search_dir" ]]; then
         printf '[]\n'
@@ -19,35 +18,43 @@ collect_file_stats() {
     while IFS= read -r file; do
         [[ -n "$file" ]] || continue
 
-        local file_name size_bytes
+        local file_name size_bytes line_count
         file_name="$(basename "$file")"
         size_bytes="$(wc -c < "$file" | tr -d '[:space:]')"
+        line_count="$(wc -l < "$file" | tr -d '[:space:]')"
 
-        case "$mode" in
-            lines)
-                local line_count
-                line_count="$(wc -l < "$file" | tr -d '[:space:]')"
-                jq -n \
-                    --arg file "$file_name" \
-                    --argjson size_bytes "$size_bytes" \
-                    --argjson line_count "$line_count" \
-                    '{file: $file, size_bytes: $size_bytes, line_count: $line_count}'
-                ;;
-            list_size)
-                local list_size
-                list_size="$(jq 'length' "$file")"
-                jq -n \
-                    --arg file "$file_name" \
-                    --argjson size_bytes "$size_bytes" \
-                    --argjson list_size "$list_size" \
-                    '{file: $file, size_bytes: $size_bytes, list_size: $list_size}'
-                ;;
-            *)
-                echo "Unknown mode: $mode" >&2
-                exit 1
-                ;;
-        esac
+        jq -n \
+            --arg file "$file_name" \
+            --argjson size_bytes "$size_bytes" \
+            --argjson line_count "$line_count" \
+            '{file: $file, size_bytes: $size_bytes, line_count: $line_count}'
     done | jq -s '.'
+}
+
+collect_metrics_summary() {
+    local search_dir="$1"
+    local file_count=0
+    local total_size_bytes=0
+
+    if [[ ! -d "$search_dir" ]]; then
+        printf '%s\n' '{"file_count":0,"total_size_bytes":0}'
+        return
+    fi
+
+    while IFS= read -r file; do
+        [[ -n "$file" ]] || continue
+
+        local size_bytes
+        size_bytes="$(wc -c < "$file" | tr -d '[:space:]')"
+
+        file_count=$((file_count + 1))
+        total_size_bytes=$((total_size_bytes + size_bytes))
+    done < <(
+        find "$search_dir" -mindepth 1 -maxdepth 1 -type f -name 'metric*.json' -print 2>/dev/null |
+        LC_ALL=C sort
+    )
+
+    printf '{"file_count":%d,"total_size_bytes":%d}\n' "$file_count" "$total_size_bytes"
 }
 
 parse_run_log() {
@@ -125,9 +132,9 @@ while IFS= read -r run_dir; do
 
             subdir="$run_dir/$name"
 
-            logs_json="$(collect_file_stats "$subdir" '*.log' lines)"
-            traces_json="$(collect_file_stats "$subdir/metrics" 'traces*.csv' lines)"
-            metrics_json="$(collect_file_stats "$subdir/metrics" 'metric*.json' list_size)"
+            logs_json="$(collect_line_stats "$subdir" '*.log')"
+            traces_json="$(collect_line_stats "$subdir/metrics" 'traces*.csv')"
+            metrics_json="$(collect_metrics_summary "$subdir/metrics")"
 
             jq -n \
                 --arg name "$name" \
