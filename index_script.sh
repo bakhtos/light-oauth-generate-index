@@ -2,7 +2,9 @@
 set -euo pipefail
 
 BASE_DIR="${1:-.}"
-OUTPUT_JSON="${2:-lo_runs.json}"
+OUTPUT_DIR="${2:-./run_json}"
+
+mkdir -p "$OUTPUT_DIR"
 
 collect_line_stats() {
     local search_dir="$1"
@@ -27,7 +29,7 @@ collect_line_stats() {
             --arg file "$file_name" \
             --argjson size_bytes "$size_bytes" \
             --argjson line_count "$line_count" \
-            '{file: $file, bytes: $size_bytes, lines: $line_count}'
+            '{file: $file, size_bytes: $size_bytes, line_count: $line_count}'
     done | jq -s '.'
 }
 
@@ -37,7 +39,7 @@ collect_metrics_summary() {
     local total_size_bytes=0
 
     if [[ ! -d "$search_dir" ]]; then
-        printf '%s\n' '{"files":0,"total_bytes":0}'
+        printf '%s\n' '{"file_count":0,"total_size_bytes":0}'
         return
     fi
 
@@ -54,7 +56,7 @@ collect_metrics_summary() {
         LC_ALL=C sort
     )
 
-    printf '{"files":%d,"total_bytes":%d}\n' "$file_count" "$total_size_bytes"
+    printf '{"file_count":%d,"total_size_bytes":%d}\n' "$file_count" "$total_size_bytes"
 }
 
 parse_run_log() {
@@ -115,65 +117,56 @@ parse_run_log() {
     ' < "$run_log"
 }
 
-base_name="$(basename "$BASE_DIR")"
+find "$BASE_DIR" -mindepth 1 -maxdepth 1 -type d -name 'LO2_run_*' -print |
+LC_ALL=C sort |
+while IFS= read -r run_dir; do
+    [[ -n "$run_dir" ]] || continue
 
-runs_json="$(
-    find "$BASE_DIR" -mindepth 1 -maxdepth 1 -type d -name 'LO2_run_*' -print |
-    LC_ALL=C sort |
-    while IFS= read -r run_dir; do
-        [[ -n "$run_dir" ]] || continue
+    run_name="$(basename "$run_dir")"
+    run_meta="$(parse_run_log "$run_dir/run_log.log")"
 
-        run_name="$(basename "$run_dir")"
-        run_meta="$(parse_run_log "$run_dir/run_log.log")"
+    subdirs_json="$(
+        jq -c '.subdirs[]' <<< "$run_meta" |
+        while IFS= read -r sub_meta; do
+            name="$(jq -r '.name' <<< "$sub_meta")"
+            start="$(jq '.start' <<< "$sub_meta")"
+            end="$(jq '.end' <<< "$sub_meta")"
 
-        subdirs_json="$(
-            jq -c '.subdirs[]' <<< "$run_meta" |
-            while IFS= read -r sub_meta; do
-                name="$(jq -r '.name' <<< "$sub_meta")"
-                start="$(jq '.start' <<< "$sub_meta")"
-                end="$(jq '.end' <<< "$sub_meta")"
+            subdir="$run_dir/$name"
 
-                subdir="$run_dir/$name"
+            logs_json="$(collect_line_stats "$subdir" '*.log')"
+            traces_json="$(collect_line_stats "$subdir/metrics" 'traces*.csv')"
+            metrics_json="$(collect_metrics_summary "$subdir/metrics")"
 
-                logs_json="$(collect_line_stats "$subdir" '*.log')"
-                traces_json="$(collect_line_stats "$subdir/metrics" 'traces*.csv')"
-                metrics_json="$(collect_metrics_summary "$subdir/metrics")"
+            jq -n \
+                --arg name "$name" \
+                --argjson start "$start" \
+                --argjson end "$end" \
+                --argjson logs "$logs_json" \
+                --argjson traces "$traces_json" \
+                --argjson metrics "$metrics_json" \
+                '{
+                    name: $name,
+                    start: $start,
+                    end: $end,
+                    logs: $logs,
+                    traces: $traces,
+                    metrics: $metrics
+                }'
+        done | jq -s '.'
+    )"
 
-                jq -n \
-                    --arg name "$name" \
-                    --argjson start "$start" \
-                    --argjson end "$end" \
-                    --argjson logs "$logs_json" \
-                    --argjson traces "$traces_json" \
-                    --argjson metrics "$metrics_json" \
-                    '{
-                        test: $name,
-                        start: $start,
-                        end: $end,
-                        logs: $logs,
-                        traces: $traces,
-                        metrics: $metrics
-                    }'
-            done | jq -s '.'
-        )"
+    jq -n \
+        --arg name "$run_name" \
+        --argjson start "$(jq '.run_start' <<< "$run_meta")" \
+        --argjson end "$(jq '.run_end' <<< "$run_meta")" \
+        --argjson subdirectories "$subdirs_json" \
+        '{
+            name: $name,
+            start: $start,
+            end: $end,
+            subdirectories: $subdirectories
+        }' > "$OUTPUT_DIR/$run_name.json"
 
-        jq -n \
-            --arg name "$run_name" \
-            --argjson start "$(jq '.run_start' <<< "$run_meta")" \
-            --argjson end "$(jq '.run_end' <<< "$run_meta")" \
-            --argjson subdirectories "$subdirs_json" \
-            '{
-                run: $name,
-                start: $start,
-                end: $end,
-                tests: $subdirectories
-            }'
-    done | jq -s '.'
-)"
-
-jq -n \
-    --arg base "$base_name" \
-    --argjson runs "$runs_json" \
-    '{($base): $runs}' > "$OUTPUT_JSON"
-
-echo "Wrote $OUTPUT_JSON"
+    echo "Wrote $OUTPUT_DIR/$run_name.json"
+done
