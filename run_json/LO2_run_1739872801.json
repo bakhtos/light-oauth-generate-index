@@ -1,0 +1,6379 @@
+{
+  "name": "LO2_run_1739872801",
+  "start": 1739872801,
+  "end": 1739879080,
+  "subdirectories": [
+    {
+      "name": "correct",
+      "start": 1739872842,
+      "end": 1739872958,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 12317976,
+          "line_count": 84702
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 10474242,
+          "line_count": 63341
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 663821,
+          "line_count": 5758
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7991504,
+          "line_count": 50523
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5360483,
+          "line_count": 27881
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10427916,
+          "line_count": 69825
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 4368231,
+          "line_count": 26582
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 22163859,
+          "line_count": 60711
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15348,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17390,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 14022,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14890,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14971,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15825,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14908,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 37843496
+      }
+    },
+    {
+      "name": "code_verifier_too_long_pkce_400",
+      "start": 1739872967,
+      "end": 1739873095,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 14353317,
+          "line_count": 96800
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 13277409,
+          "line_count": 80550
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 577838,
+          "line_count": 4955
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 9701441,
+          "line_count": 60282
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5794643,
+          "line_count": 29746
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13137649,
+          "line_count": 92673
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 4891303,
+          "line_count": 29929
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 25924374,
+          "line_count": 73081
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14858,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15367,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13702,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14682,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14891,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15802,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15094,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 41563363
+      }
+    },
+    {
+      "name": "authorization_code_missing_response_type_400",
+      "start": 1739873104,
+      "end": 1739873278,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 18978370,
+          "line_count": 128853
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 17220857,
+          "line_count": 104614
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 746613,
+          "line_count": 6271
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 12538966,
+          "line_count": 78312
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7841052,
+          "line_count": 40908
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 15372510,
+          "line_count": 103705
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6713936,
+          "line_count": 41522
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 37345689,
+          "line_count": 110562
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15337,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16032,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13622,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15532,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14451,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15689,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15189,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 55416026
+      }
+    },
+    {
+      "name": "authorization_code_invalid_client_id_404",
+      "start": 1739873287,
+      "end": 1739873434,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 19431315,
+          "line_count": 132548
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 21913674,
+          "line_count": 132001
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 853268,
+          "line_count": 7417
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 12007143,
+          "line_count": 74765
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8214375,
+          "line_count": 41589
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13868855,
+          "line_count": 93082
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6980880,
+          "line_count": 42892
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 33932606,
+          "line_count": 103386
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15696,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17398,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13736,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15130,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14249,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15515,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14953,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 47136450
+      }
+    },
+    {
+      "name": "register_service_400_service_id",
+      "start": 1739873446,
+      "end": 1739873623,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 22653730,
+          "line_count": 155686
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 17856768,
+          "line_count": 108340
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 967508,
+          "line_count": 8155
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 13366329,
+          "line_count": 84353
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 9261989,
+          "line_count": 49646
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 18371149,
+          "line_count": 122508
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8307357,
+          "line_count": 51038
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 38832440,
+          "line_count": 107026
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15386,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17792,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13893,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15477,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14794,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14875,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14826,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 56321879
+      }
+    },
+    {
+      "name": "update_client_404_clientId",
+      "start": 1739873636,
+      "end": 1739873660,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 3180097,
+          "line_count": 20695
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2165772,
+          "line_count": 13262
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 107864,
+          "line_count": 891
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1566231,
+          "line_count": 9777
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1470413,
+          "line_count": 7403
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 1982585,
+          "line_count": 13251
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1121479,
+          "line_count": 6754
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 4525360,
+          "line_count": 13132
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15081,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15987,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13674,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15592,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14828,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14908,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14483,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 9487613
+      }
+    },
+    {
+      "name": "access_token_client_id_not_found_404",
+      "start": 1739873666,
+      "end": 1739873781,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 15756109,
+          "line_count": 105698
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 15826252,
+          "line_count": 95825
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 529247,
+          "line_count": 4365
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8393908,
+          "line_count": 52501
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7323736,
+          "line_count": 37068
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 12836827,
+          "line_count": 98693
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5633177,
+          "line_count": 34559
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 25320331,
+          "line_count": 77561
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15511,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17628,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13688,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15260,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14927,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15324,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14784,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 37345006
+      }
+    },
+    {
+      "name": "update_password_404_user_not_found",
+      "start": 1739873791,
+      "end": 1739873893,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 13800434,
+          "line_count": 93550
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 10570109,
+          "line_count": 64422
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 607839,
+          "line_count": 5197
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7696268,
+          "line_count": 48550
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5784755,
+          "line_count": 29165
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10598276,
+          "line_count": 71128
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5376261,
+          "line_count": 32356
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 22710969,
+          "line_count": 62884
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15099,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15901,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13772,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 16039,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14652,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15217,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14591,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 33367922
+      }
+    },
+    {
+      "name": "update_password_400_not_match",
+      "start": 1739873904,
+      "end": 1739873985,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 10632510,
+          "line_count": 72379
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 8055254,
+          "line_count": 49177
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 392058,
+          "line_count": 3310
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 5873968,
+          "line_count": 37097
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4524270,
+          "line_count": 22846
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 8394772,
+          "line_count": 56271
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3960151,
+          "line_count": 23851
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 17949463,
+          "line_count": 49616
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14413,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16348,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13877,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15440,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15124,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15188,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15078,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 26939482
+      }
+    },
+    {
+      "name": "code_verifier_too_short_pkce_400",
+      "start": 1739873996,
+      "end": 1739874126,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 16402081,
+          "line_count": 111305
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 14608196,
+          "line_count": 88117
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 596465,
+          "line_count": 4930
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8824222,
+          "line_count": 56013
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7203510,
+          "line_count": 36300
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13889447,
+          "line_count": 98778
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6166933,
+          "line_count": 38035
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 27485539,
+          "line_count": 80261
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14786,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15128,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13860,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15597,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15103,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15413,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14300,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 41941273
+      }
+    },
+    {
+      "name": "update_client_400_clientProfile",
+      "start": 1739874137,
+      "end": 1739874283,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 16852602,
+          "line_count": 107269
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 13580892,
+          "line_count": 82274
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 825629,
+          "line_count": 7009
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 9149935,
+          "line_count": 57564
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7845216,
+          "line_count": 40124
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13824712,
+          "line_count": 92414
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6534628,
+          "line_count": 39765
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 29289477,
+          "line_count": 80695
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15411,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16067,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13514,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15221,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14806,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14956,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15134,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 46841670
+      }
+    },
+    {
+      "name": "code_challenge_too_long_pkce_400",
+      "start": 1739874297,
+      "end": 1739874338,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 4550382,
+          "line_count": 30591
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 4503154,
+          "line_count": 26518
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 270772,
+          "line_count": 2393
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2215472,
+          "line_count": 14032
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 2200973,
+          "line_count": 11495
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 3306492,
+          "line_count": 22114
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1746828,
+          "line_count": 10549
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 7801841,
+          "line_count": 22822
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15104,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 19051,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13756,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15293,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14675,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14869,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15152,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 14694106
+      }
+    },
+    {
+      "name": "get_client_404_no_client",
+      "start": 1739874344,
+      "end": 1739874483,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 16490035,
+          "line_count": 112531
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 13098836,
+          "line_count": 80093
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 716311,
+          "line_count": 5928
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8379623,
+          "line_count": 52948
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7665188,
+          "line_count": 38989
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13542349,
+          "line_count": 90553
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6636552,
+          "line_count": 40912
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 28611101,
+          "line_count": 78437
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14940,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16126,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13634,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15493,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14897,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15237,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14441,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 44700070
+      }
+    },
+    {
+      "name": "register_user_400_email_exists",
+      "start": 1739874497,
+      "end": 1739874583,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 10073458,
+          "line_count": 68741
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 7576137,
+          "line_count": 46140
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 358119,
+          "line_count": 2884
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4719885,
+          "line_count": 29729
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4708484,
+          "line_count": 24142
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 7884879,
+          "line_count": 52457
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5644929,
+          "line_count": 28852
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 16967347,
+          "line_count": 47130
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15394,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15922,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13611,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15220,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14425,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15668,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15112,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 28471998
+      }
+    },
+    {
+      "name": "invalid_code_challenge_method_pkce_400",
+      "start": 1739874595,
+      "end": 1739874673,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 1237,
+          "line_count": 7
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 8710196,
+          "line_count": 58194
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 7731585,
+          "line_count": 46274
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 322210,
+          "line_count": 2658
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4049013,
+          "line_count": 25537
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3921770,
+          "line_count": 20290
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 6750753,
+          "line_count": 45215
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3169726,
+          "line_count": 19317
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 15031408,
+          "line_count": 42393
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15344,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15938,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13658,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15197,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14785,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15177,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15145,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 26023010
+      }
+    },
+    {
+      "name": "delete_service_404_no_service",
+      "start": 1739874683,
+      "end": 1739874760,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 7900212,
+          "line_count": 53182
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 6039538,
+          "line_count": 36996
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 380532,
+          "line_count": 3254
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3860797,
+          "line_count": 24399
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4213714,
+          "line_count": 21173
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 6377350,
+          "line_count": 42610
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3118861,
+          "line_count": 18981
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 13570606,
+          "line_count": 37598
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14844,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15479,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13884,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15127,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15185,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15395,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15233,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 25716095
+      }
+    },
+    {
+      "name": "code_verifier_missing_pkce_400",
+      "start": 1739874769,
+      "end": 1739874929,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 19245133,
+          "line_count": 131745
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 16651004,
+          "line_count": 101432
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 793368,
+          "line_count": 6707
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8805547,
+          "line_count": 55355
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8468270,
+          "line_count": 43785
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 16939370,
+          "line_count": 118939
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7426425,
+          "line_count": 45698
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 33004639,
+          "line_count": 92118
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15749,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15872,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13826,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15218,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15021,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15114,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14614,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 51131534
+      }
+    },
+    {
+      "name": "register_client_400_clientProfile",
+      "start": 1739874942,
+      "end": 1739875088,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 17143451,
+          "line_count": 127873
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 11064720,
+          "line_count": 68694
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 526814,
+          "line_count": 4388
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7688747,
+          "line_count": 48436
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 6866286,
+          "line_count": 36012
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13717082,
+          "line_count": 90438
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6051491,
+          "line_count": 37153
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 28403048,
+          "line_count": 73843
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14700,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17694,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13695,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 16000,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14556,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15697,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14377,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 46846263
+      }
+    },
+    {
+      "name": "authorization_code_invalid_password_401",
+      "start": 1739875099,
+      "end": 1739875270,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 20923044,
+          "line_count": 141078
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 22780957,
+          "line_count": 134945
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 768612,
+          "line_count": 6405
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 9437168,
+          "line_count": 59497
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 9380540,
+          "line_count": 47909
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 16024287,
+          "line_count": 107223
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8096578,
+          "line_count": 49250
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 36275691,
+          "line_count": 110287
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14998,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16602,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13812,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15047,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14717,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15307,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14957,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 54503991
+      }
+    },
+    {
+      "name": "get_service_404_no_service",
+      "start": 1739875286,
+      "end": 1739875438,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 18048715,
+          "line_count": 124101
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 13033667,
+          "line_count": 79707
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 714285,
+          "line_count": 5913
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7893526,
+          "line_count": 50669
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8457767,
+          "line_count": 42594
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 14259260,
+          "line_count": 94685
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7263299,
+          "line_count": 44162
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 29869642,
+          "line_count": 81142
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14918,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 14708,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13716,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14872,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14924,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15529,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15135,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 48685372
+      }
+    },
+    {
+      "name": "authorization_code_client_id_missing_400",
+      "start": 1739875453,
+      "end": 1739875615,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 19413703,
+          "line_count": 133825
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 14925453,
+          "line_count": 92009
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 810773,
+          "line_count": 6916
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8302215,
+          "line_count": 52864
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8689583,
+          "line_count": 44425
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 15023883,
+          "line_count": 100625
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7592880,
+          "line_count": 46171
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 35229516,
+          "line_count": 103331
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15131,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15709,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13739,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15539,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14867,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15473,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14874,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 51745794
+      }
+    },
+    {
+      "name": "update_password_401_wrong_password",
+      "start": 1739875627,
+      "end": 1739875782,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 17681690,
+          "line_count": 119161
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 12335174,
+          "line_count": 74810
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 749982,
+          "line_count": 6374
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7320863,
+          "line_count": 46210
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7874847,
+          "line_count": 40111
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 14380274,
+          "line_count": 95576
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7639401,
+          "line_count": 46437
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 29632989,
+          "line_count": 79907
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15379,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16493,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13634,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15064,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14892,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14958,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15428,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 49602594
+      }
+    },
+    {
+      "name": "invalid_code_verifier_format_PKCE_400",
+      "start": 1739875794,
+      "end": 1739875823,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 3354519,
+          "line_count": 21895
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2381703,
+          "line_count": 14340
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 79812,
+          "line_count": 633
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1195077,
+          "line_count": 7600
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1485946,
+          "line_count": 7732
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 2499691,
+          "line_count": 17243
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1245689,
+          "line_count": 7621
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 4941809,
+          "line_count": 14142
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14805,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15347,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13823,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14922,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14703,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15821,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15149,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 11021318
+      }
+    },
+    {
+      "name": "access_token_authorization_form_401",
+      "start": 1739875834,
+      "end": 1739875885,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 6254223,
+          "line_count": 41086
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 6213629,
+          "line_count": 37986
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 246726,
+          "line_count": 2073
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2360056,
+          "line_count": 14657
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 2925171,
+          "line_count": 14905
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 4900176,
+          "line_count": 37422
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 2456123,
+          "line_count": 14796
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 10261168,
+          "line_count": 31048
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15798,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16386,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13674,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15778,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14678,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15417,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15194,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 17757854
+      }
+    },
+    {
+      "name": "access_token_client_secret_wrong_401",
+      "start": 1739875895,
+      "end": 1739876042,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 16831309,
+          "line_count": 112387
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 16552552,
+          "line_count": 100447
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 647413,
+          "line_count": 5521
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7175659,
+          "line_count": 45296
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8084750,
+          "line_count": 39957
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 15056826,
+          "line_count": 113952
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 6827721,
+          "line_count": 41713
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 28483135,
+          "line_count": 84943
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14583,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17502,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13699,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15625,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14728,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15207,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14900,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 47157513
+      }
+    },
+    {
+      "name": "register_client_400_clientType",
+      "start": 1739876056,
+      "end": 1739876083,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 3029727,
+          "line_count": 22631
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 1945256,
+          "line_count": 12119
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 141058,
+          "line_count": 1238
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1124862,
+          "line_count": 7206
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1503730,
+          "line_count": 7387
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 2172266,
+          "line_count": 14445
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1125016,
+          "line_count": 6802
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 4708824,
+          "line_count": 12812
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15509,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17099,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13685,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15257,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15008,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14874,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15381,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 10409634
+      }
+    },
+    {
+      "name": "access_token_illegal_grant_type_400",
+      "start": 1739876094,
+      "end": 1739876251,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 18593151,
+          "line_count": 125137
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 19346561,
+          "line_count": 117257
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 703158,
+          "line_count": 5879
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7632575,
+          "line_count": 48386
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8997252,
+          "line_count": 45982
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 15756914,
+          "line_count": 103609
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7618586,
+          "line_count": 46225
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 34063561,
+          "line_count": 98341
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15643,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17380,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13642,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15201,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14607,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15434,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14957,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 50221614
+      }
+    },
+    {
+      "name": "get_client_page_400_no_page",
+      "start": 1739876267,
+      "end": 1739876298,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 4144497,
+          "line_count": 26735
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2108184,
+          "line_count": 12722
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 148718,
+          "line_count": 1268
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1344249,
+          "line_count": 8799
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1789815,
+          "line_count": 9280
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 2419606,
+          "line_count": 15984
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1451947,
+          "line_count": 9078
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 5268833,
+          "line_count": 14839
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15214,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15676,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13769,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15671,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14815,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15576,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14582,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 11697116
+      }
+    },
+    {
+      "name": "delete_token_404",
+      "start": 1739876309,
+      "end": 1739876353,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 5276266,
+          "line_count": 34717
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 3565062,
+          "line_count": 21700
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 210464,
+          "line_count": 1760
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1867627,
+          "line_count": 12057
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 2494011,
+          "line_count": 12615
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 4436733,
+          "line_count": 29655
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 2054321,
+          "line_count": 12365
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 8834317,
+          "line_count": 23622
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15839,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16844,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13668,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15186,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14529,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15234,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14489,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 15702293
+      }
+    },
+    {
+      "name": "register_client_404_no_user",
+      "start": 1739876363,
+      "end": 1739876458,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 11100353,
+          "line_count": 78438
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 7395119,
+          "line_count": 44892
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 618144,
+          "line_count": 5413
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4360630,
+          "line_count": 28099
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5092489,
+          "line_count": 25542
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 9730693,
+          "line_count": 64483
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 4597693,
+          "line_count": 28380
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 19777938,
+          "line_count": 50765
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14842,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17183,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13715,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15064,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14860,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15528,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14757,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 31411809
+      }
+    },
+    {
+      "name": "update_user_404_no_user",
+      "start": 1739876469,
+      "end": 1739876523,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 6358443,
+          "line_count": 42939
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 4551283,
+          "line_count": 27740
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 163740,
+          "line_count": 1231
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2342403,
+          "line_count": 14994
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3164431,
+          "line_count": 16406
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 5080482,
+          "line_count": 33481
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3843976,
+          "line_count": 18831
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 10617225,
+          "line_count": 28999
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14467,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17128,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13926,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14939,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14810,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15508,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15146,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 18782583
+      }
+    },
+    {
+      "name": "get_service_page_400_no_page",
+      "start": 1739876534,
+      "end": 1739876637,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 12163238,
+          "line_count": 82412
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 9074023,
+          "line_count": 55233
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 551380,
+          "line_count": 4584
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4954802,
+          "line_count": 31626
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 6864846,
+          "line_count": 34529
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10747268,
+          "line_count": 70885
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5589526,
+          "line_count": 34276
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 22335286,
+          "line_count": 60240
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15382,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15197,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13719,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15410,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15166,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15584,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14811,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 33753222
+      }
+    },
+    {
+      "name": "access_token_missing_authorization_header_400",
+      "start": 1739876651,
+      "end": 1739876675,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 2636367,
+          "line_count": 17489
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2227103,
+          "line_count": 13522
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 231992,
+          "line_count": 2131
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 930561,
+          "line_count": 5761
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1457418,
+          "line_count": 7259
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 1758079,
+          "line_count": 13423
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1131141,
+          "line_count": 6922
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 4319919,
+          "line_count": 13195
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15493,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15961,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13875,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15143,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14999,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15693,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15414,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 9491193
+      }
+    },
+    {
+      "name": "get_token_page_400_no_page",
+      "start": 1739876683,
+      "end": 1739876711,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 3553842,
+          "line_count": 23303
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2108671,
+          "line_count": 12919
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 146622,
+          "line_count": 1256
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1392925,
+          "line_count": 8584
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1668824,
+          "line_count": 8514
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 2303938,
+          "line_count": 15220
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1339767,
+          "line_count": 8132
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 5135761,
+          "line_count": 14563
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14733,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16750,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13834,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15501,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14523,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15264,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15006,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 10716049
+      }
+    },
+    {
+      "name": "access_token_auth_header_error_401",
+      "start": 1739876723,
+      "end": 1739876895,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 19094917,
+          "line_count": 128553
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 19202933,
+          "line_count": 116453
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 673309,
+          "line_count": 5554
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 8151633,
+          "line_count": 51586
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8976202,
+          "line_count": 45994
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 18096429,
+          "line_count": 135988
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8061596,
+          "line_count": 48941
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 34373364,
+          "line_count": 100859
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15201,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17137,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13636,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15159,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15343,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15471,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14774,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 54815847
+      }
+    },
+    {
+      "name": "register_service_404_no_user",
+      "start": 1739876909,
+      "end": 1739876989,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 9739334,
+          "line_count": 64665
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 6645121,
+          "line_count": 40787
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 372302,
+          "line_count": 3092
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3605178,
+          "line_count": 22872
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3620032,
+          "line_count": 20131
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 8075368,
+          "line_count": 53282
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3944482,
+          "line_count": 23635
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 16502019,
+          "line_count": 43303
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14553,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15400,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13885,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15321,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15054,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15822,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15317,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 26640544
+      }
+    },
+    {
+      "name": "access_token_form_urlencoded_400",
+      "start": 1739877002,
+      "end": 1739877106,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 12140476,
+          "line_count": 83476
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 12341900,
+          "line_count": 74835
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 518630,
+          "line_count": 4384
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4719609,
+          "line_count": 30275
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 6055599,
+          "line_count": 30833
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10602495,
+          "line_count": 71516
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5429367,
+          "line_count": 33173
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 22320282,
+          "line_count": 64578
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15955,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16518,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13591,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14659,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14929,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15189,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14911,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 33990620
+      }
+    },
+    {
+      "name": "get_user_404_no_user",
+      "start": 1739877119,
+      "end": 1739877150,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 3790302,
+          "line_count": 24696
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 2451993,
+          "line_count": 14966
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 147671,
+          "line_count": 1209
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1317072,
+          "line_count": 8445
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 1819830,
+          "line_count": 9204
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 2814084,
+          "line_count": 18306
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 1614628,
+          "line_count": 9946
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 6145349,
+          "line_count": 16704
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15559,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15779,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13794,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15251,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14984,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 14919,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15108,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 11635041
+      }
+    },
+    {
+      "name": "code_challenge_too_short_pkce_400",
+      "start": 1739877158,
+      "end": 1739877312,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 18623696,
+          "line_count": 127450
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 16245655,
+          "line_count": 98699
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 911319,
+          "line_count": 7913
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 6968291,
+          "line_count": 44463
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 9008836,
+          "line_count": 45601
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 16174720,
+          "line_count": 107246
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8332152,
+          "line_count": 49863
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 34136972,
+          "line_count": 94448
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15349,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 18623,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13722,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14852,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14858,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15506,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14734,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 49304832
+      }
+    },
+    {
+      "name": "register_service_400_service_type",
+      "start": 1739877324,
+      "end": 1739877380,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 6470045,
+          "line_count": 43188
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 4332392,
+          "line_count": 26336
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 261575,
+          "line_count": 2160
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2315203,
+          "line_count": 14703
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3690760,
+          "line_count": 26211
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 5368512,
+          "line_count": 35718
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 2858919,
+          "line_count": 17473
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 11044787,
+          "line_count": 29819
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15020,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16803,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13724,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14818,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14902,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15383,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14484,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 19292183
+      }
+    },
+    {
+      "name": "verification_failed_pkce_400",
+      "start": 1739877392,
+      "end": 1739877547,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 17829355,
+          "line_count": 121811
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 15132609,
+          "line_count": 91835
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 721187,
+          "line_count": 6045
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 6540093,
+          "line_count": 41752
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 8615082,
+          "line_count": 44070
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 16554588,
+          "line_count": 115689
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8044437,
+          "line_count": 49378
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 32214049,
+          "line_count": 88474
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14652,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16443,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13726,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15635,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15465,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15083,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14578,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 49614188
+      }
+    },
+    {
+      "name": "update_service_404_service_id",
+      "start": 1739877564,
+      "end": 1739877720,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 17576834,
+          "line_count": 120628
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 12886433,
+          "line_count": 78578
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 823655,
+          "line_count": 7048
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 6677973,
+          "line_count": 42647
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 9378539,
+          "line_count": 47505
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 16302639,
+          "line_count": 107780
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8280722,
+          "line_count": 50832
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 33216726,
+          "line_count": 87629
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15318,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15125,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13638,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14780,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15340,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15592,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14630,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 49919134
+      }
+    },
+    {
+      "name": "delete_user_404_no_user",
+      "start": 1739877732,
+      "end": 1739877906,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 19956413,
+          "line_count": 137485
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 14130064,
+          "line_count": 87367
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 875651,
+          "line_count": 7403
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 7719397,
+          "line_count": 49389
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 9299514,
+          "line_count": 47947
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 18616102,
+          "line_count": 122361
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 9702672,
+          "line_count": 58369
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 37645930,
+          "line_count": 97449
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14419,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15639,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13966,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14820,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15037,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15606,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15434,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 55432947
+      }
+    },
+    {
+      "name": "register_user_400_user_exists",
+      "start": 1739877924,
+      "end": 1739877999,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 8279466,
+          "line_count": 55585
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 5669434,
+          "line_count": 34395
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 325064,
+          "line_count": 2701
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2858161,
+          "line_count": 18417
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4214234,
+          "line_count": 21410
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 7443240,
+          "line_count": 48845
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5262233,
+          "line_count": 27316
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 15284079,
+          "line_count": 40671
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15192,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15247,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13709,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14908,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15080,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15127,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15448,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 25112605
+      }
+    },
+    {
+      "name": "get_token_404",
+      "start": 1739878012,
+      "end": 1739878078,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 7164553,
+          "line_count": 49183
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 4623251,
+          "line_count": 28308
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 306873,
+          "line_count": 2597
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2141950,
+          "line_count": 13982
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3242552,
+          "line_count": 16842
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 6316553,
+          "line_count": 41417
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3153326,
+          "line_count": 19155
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 12650908,
+          "line_count": 32668
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14835,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15640,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13777,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14607,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14597,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15581,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15277,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 22354403
+      }
+    },
+    {
+      "name": "code_challenge_invalid_format_pkce_400",
+      "start": 1739878091,
+      "end": 1739878223,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 14991215,
+          "line_count": 102526
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 13456696,
+          "line_count": 80771
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 675378,
+          "line_count": 5800
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 5169306,
+          "line_count": 33142
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 7248993,
+          "line_count": 36749
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 13234518,
+          "line_count": 87215
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 7066243,
+          "line_count": 42569
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 28401668,
+          "line_count": 76579
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15466,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16468,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13625,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15110,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14759,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15483,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14705,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 42567895
+      }
+    },
+    {
+      "name": "update_service_404_user_id",
+      "start": 1739878240,
+      "end": 1739878345,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 11342053,
+          "line_count": 77096
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 7750127,
+          "line_count": 47485
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 506175,
+          "line_count": 4318
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3986302,
+          "line_count": 25230
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5267637,
+          "line_count": 26891
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10188513,
+          "line_count": 67307
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5404997,
+          "line_count": 32580
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 20911341,
+          "line_count": 54460
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15593,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17107,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13792,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15074,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14282,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15411,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15113,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 34300293
+      }
+    },
+    {
+      "name": "update_client_404_ownerId",
+      "start": 1739878358,
+      "end": 1739878458,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 11295975,
+          "line_count": 77102
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 7272803,
+          "line_count": 44801
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 468416,
+          "line_count": 3949
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3731684,
+          "line_count": 23704
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5338932,
+          "line_count": 26960
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 9960003,
+          "line_count": 66245
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5245635,
+          "line_count": 32275
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 19702665,
+          "line_count": 51617
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15698,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16549,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13811,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14938,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14941,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15515,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14679,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 32769211
+      }
+    },
+    {
+      "name": "delete_client_404_no_client",
+      "start": 1739878469,
+      "end": 1739878582,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 11596217,
+          "line_count": 71480
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 8350819,
+          "line_count": 50613
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 348021,
+          "line_count": 2690
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 4005964,
+          "line_count": 25045
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 5793780,
+          "line_count": 28661
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 10899720,
+          "line_count": 71350
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5522508,
+          "line_count": 32780
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 22255690,
+          "line_count": 58480
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15586,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15799,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13739,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14650,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15208,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15462,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 15040,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 36750715
+      }
+    },
+    {
+      "name": "register_user_400_password_no_match",
+      "start": 1739878599,
+      "end": 1739878699,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 10153259,
+          "line_count": 69768
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 6797012,
+          "line_count": 41367
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 387333,
+          "line_count": 3200
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3473375,
+          "line_count": 22480
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4960782,
+          "line_count": 24894
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 9543879,
+          "line_count": 63061
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 8084876,
+          "line_count": 36672
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 19250482,
+          "line_count": 49996
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15244,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17663,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13779,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15849,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14782,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15512,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14723,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 32769252
+      }
+    },
+    {
+      "name": "update_client_400_clientType",
+      "start": 1739878715,
+      "end": 1739878806,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 9691254,
+          "line_count": 61899
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 6662045,
+          "line_count": 40889
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 390138,
+          "line_count": 3199
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 3403741,
+          "line_count": 22218
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 4793801,
+          "line_count": 24582
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 9230395,
+          "line_count": 60475
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 4709728,
+          "line_count": 28531
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 18538825,
+          "line_count": 48331
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 14374,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 16549,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13767,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14916,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14516,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15132,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14860,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 30012519
+      }
+    },
+    {
+      "name": "authorization_code_response_not_code_400",
+      "start": 1739878819,
+      "end": 1739878865,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 4889674,
+          "line_count": 32951
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 3783494,
+          "line_count": 23405
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 158554,
+          "line_count": 1305
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 1558358,
+          "line_count": 10030
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 2452373,
+          "line_count": 12099
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 3976138,
+          "line_count": 26443
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 2188324,
+          "line_count": 13620
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 9241597,
+          "line_count": 26344
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15018,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 17248,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13888,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14649,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 15110,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15689,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14852,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 16229650
+      }
+    },
+    {
+      "name": "register_user_400_no_password",
+      "start": 1739878878,
+      "end": 1739878955,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 7528295,
+          "line_count": 50797
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 5163674,
+          "line_count": 31634
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 190224,
+          "line_count": 1411
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2620110,
+          "line_count": 16686
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3842635,
+          "line_count": 19252
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 7086235,
+          "line_count": 46804
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 5847656,
+          "line_count": 28160
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 14316370,
+          "line_count": 37363
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15079,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15106,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13738,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 14873,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14968,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15477,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14700,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 25723801
+      }
+    },
+    {
+      "name": "get_user_page_400_no_page",
+      "start": 1739878968,
+      "end": 1739879045,
+      "logs": [
+        {
+          "file": "jaeger-container.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-cadvisor-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-mysqldb-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-node_exporter-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "light-oauth2-oauth2-client-1.log",
+          "size_bytes": 7998688,
+          "line_count": 55079
+        },
+        {
+          "file": "light-oauth2-oauth2-code-1.log",
+          "size_bytes": 5480609,
+          "line_count": 33637
+        },
+        {
+          "file": "light-oauth2-oauth2-key-1.log",
+          "size_bytes": 316139,
+          "line_count": 2635
+        },
+        {
+          "file": "light-oauth2-oauth2-refresh-token-1.log",
+          "size_bytes": 2724182,
+          "line_count": 17480
+        },
+        {
+          "file": "light-oauth2-oauth2-service-1.log",
+          "size_bytes": 3887878,
+          "line_count": 19965
+        },
+        {
+          "file": "light-oauth2-oauth2-token-1.log",
+          "size_bytes": 7547284,
+          "line_count": 49817
+        },
+        {
+          "file": "light-oauth2-oauth2-user-1.log",
+          "size_bytes": 3792813,
+          "line_count": 22725
+        },
+        {
+          "file": "light-oauth2-prometheus-1.log",
+          "size_bytes": 0,
+          "line_count": 0
+        },
+        {
+          "file": "locust.log",
+          "size_bytes": 15136605,
+          "line_count": 39095
+        }
+      ],
+      "traces": [
+        {
+          "file": "traces_jaeger-all-in-one.csv",
+          "size_bytes": 58,
+          "line_count": 1
+        },
+        {
+          "file": "traces_oauth2-client-service.csv",
+          "size_bytes": 15546,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-code-service.csv",
+          "size_bytes": 15774,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-key-service.csv",
+          "size_bytes": 13844,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-refresh-token-service.csv",
+          "size_bytes": 15729,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-service-service.csv",
+          "size_bytes": 14795,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-token-service.csv",
+          "size_bytes": 15349,
+          "line_count": 21
+        },
+        {
+          "file": "traces_oauth2-user-service.csv",
+          "size_bytes": 14927,
+          "line_count": 21
+        }
+      ],
+      "metrics": {
+        "file_count": 360,
+        "total_size_bytes": 25723635
+      }
+    }
+  ]
+}
